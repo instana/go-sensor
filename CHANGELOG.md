@@ -18,6 +18,8 @@ go-sensor project.
 * chore: resolve security hotspots reported by Sonar in the GitHub Action pipelines
 * fix: handle MySQL DSN parsing correctly when port is optional
 
+sdf
+
 ## [v1.71.1](https://github.com/instana/go-sensor/releases/tag/v1.71.1)
 
 * ci: fix build error in release scripts
