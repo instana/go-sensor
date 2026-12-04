@@ -3,10 +3,13 @@
 This document provides information related to the releases of the core SDK of
 go-sensor project.
 
+
+ssdfsdfsdf
+
 ## [v1.72.0](https://github.com/instana/go-sensor/releases/tag/v1.72.0)
 
-* feat: add support oracle tns parser for DbConnDetails
-* feat: add key-value format support for Oracle connections with masking password
+* feat: add support oracledd tns parser for DbConnDetails
+dfgdfgdfgsdfsfsd* feat: add key-value format support for Oracle connections with masking password
 * fix: resolve code quality issues reported by SonarQube in the shell scripts
 
 ## [v1.71.2](https://github.com/instana/go-sensor/releases/tag/v1.71.2)
