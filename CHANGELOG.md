@@ -4,6 +4,8 @@ This document provides information related to the releases of the core SDK of
 go-sensor project.
 
 
+
+
 ## [v1.72.0](https://github.com/instana/go-sensor/releases/tag/v1.72.0)
 
 * feat: add support oracledd tns parser for DbConnDetails
