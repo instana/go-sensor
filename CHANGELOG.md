@@ -4,8 +4,6 @@ This document provides information related to the releases of the core SDK of
 go-sensor project.
 
 
-
-
 ## [v1.72.0](https://github.com/instana/go-sensor/releases/tag/v1.72.0)
 
 * feat: add support oracledd tns parser for DbConnDetails
@@ -17,11 +15,6 @@ go-sensor project.
 * fix: race conditions in core module
 * chore: resolve security hotspots reported by Sonar in the GitHub Action pipelines
 * fix: handle MySQL DSN parsing correctly when port is optional
-
-
-
-
-sdf
 
 ## [v1.71.1](https://github.com/instana/go-sensor/releases/tag/v1.71.1)
 
