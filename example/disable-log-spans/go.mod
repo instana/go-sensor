@@ -1,6 +1,6 @@
 module github.com/instana/go-sensor/example/disable_log_spans
 
-go 1.24.0
+go 1.25.0
 
 replace github.com/instana/go-sensor => ../../../go-sensor
 
@@ -22,6 +22,6 @@ require (
 	github.com/mattn/go-sqlite3 v1.14.28 // indirect
 	github.com/opentracing/opentracing-go v1.2.0 // indirect
 	golang.org/x/sys v0.34.0 // indirect
-	golang.org/x/text v0.27.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
