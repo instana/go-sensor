@@ -5,8 +5,8 @@ go 1.25.0
 require (
 	github.com/gorilla/mux v1.8.1
 	github.com/instana/go-sensor v1.79.0
-	github.com/instana/go-sensor/instrumentation/instapgx/v2 v2.29.0
-	github.com/jackc/pgx/v5 v5.11.0
+	github.com/instana/go-sensor/instrumentation/instapgx/v2 v2.40.0
+	github.com/jackc/pgx/v5 v5.13.0
 )
 
 require (
@@ -16,7 +16,7 @@ require (
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect
 	github.com/looplab/fsm v1.0.3 // indirect
 	github.com/opentracing/opentracing-go v1.2.0 // indirect
-	golang.org/x/text v0.31.0 // indirect
+	golang.org/x/text v0.41.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
